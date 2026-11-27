@@ -1,0 +1,12 @@
+{
+  "name": "apex-animations",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Code-drawn animation production toolkit",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}
