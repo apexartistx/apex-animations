@@ -36,3 +36,5 @@ A 30-second example follows a boy and a lamb through a meadow and into a village
 ```sh
 node runtime/render.cjs examples/the-long-way-home.cjs long-way-home.mp4
 ```
+
+For stereo music and spoken narration, see the [audio guide](references/audio.md). It includes a runnable score using the bundled Claude Animation Studio synthesizer.
