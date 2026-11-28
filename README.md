@@ -9,6 +9,13 @@ Apex Animations is a Codex skill for making original animated shorts, character 
 
 Apex brings those ideas together in an original renderer and editable scenes. In [Dusk Bell](examples/dusk-bell.cjs), a fox’s paw reaches for a ring, the pull moves the bell cord, and the chime lands on the same cue as the strike. You can render just that moment to check the grip before exporting the whole animation. The other examples cover a [mechanical press](examples/press.cjs) and a [queue explainer](examples/queue.cjs).
 
+## Watch the examples
+
+- [The Long Way Home](https://github.com/apexartistx/apex-animations/releases/download/video-examples/The-Long-Way-Home.mp4) follows a boy and a lamb from a meadow into a village.
+- Dusk Bell shows a fox pulling a bell cord. [Original](https://github.com/apexartistx/apex-animations/releases/download/video-examples/Dusk-Bell.mp4) · [Shaded edition](https://github.com/apexartistx/apex-animations/releases/download/video-examples/Dusk-Bell-Shaded.mp4)
+- The Valley Answers tells one story in six art styles. [Side-by-side comparison](https://github.com/apexartistx/apex-animations/releases/download/video-examples/The-Valley-Answers-Six-styles.mp4) · [All six individual editions](https://github.com/apexartistx/apex-animations/releases/tag/video-examples)
+- Two shorter demonstrations show constrained movement and graphic explanation. [Mechanical press](https://github.com/apexartistx/apex-animations/releases/download/video-examples/press.mp4) · [Queue explainer](https://github.com/apexartistx/apex-animations/releases/download/video-examples/queue.mp4)
+
 ## Try it locally
 
 Place this repository in your project at `.agents/skills/apex-animations`. In Codex, ask to use **Apex Animations** for your scene. The skill entry point is [SKILL.md](SKILL.md).
