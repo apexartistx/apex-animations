@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex Animations examples</title>
+<link rel="stylesheet" href="player.css">
+<main>
+  <h1>Apex Animations examples</h1>
+  <p>Short films and demonstrations drawn entirely in code.</p>
+  <video id="player" controls playsinline preload="metadata" aria-label="The Long Way Home">
+    <source src="media/The-Long-Way-Home.mp4" type="video/mp4">
+  </video>
+  <label for="film">Choose a video</label>
+  <select id="film">
+    <option value="The-Long-Way-Home">The Long Way Home</option>
+    <option value="Dusk-Bell-Shaded">Dusk Bell · Shaded</option>
+    <option value="Dusk-Bell">Dusk Bell · Original</option>
+    <optgroup label="The Valley Answers">
+      <option value="The-Valley-Answers-Six-styles">Six styles side by side</option>
+      <option value="The-Valley-Answers-Shaded-Anime">Shaded Anime</option>
+      <option value="The-Valley-Answers-Cozy-Storybook">Cozy Storybook</option>
+      <option value="The-Valley-Answers-Ink-and-Watercolor">Ink &amp; Watercolor</option>
+      <option value="The-Valley-Answers-Vintage-Comic">Vintage Comic</option>
+      <option value="The-Valley-Answers-Woodcut-Print">Woodcut Print</option>
+      <option value="The-Valley-Answers-Pixel-Art">Pixel Art</option>
+    </optgroup>
+    <option value="press">Mechanical press</option>
+    <option value="queue">Queue explainer</option>
+  </select>
+  <footer><a href="https://github.com/apexartistx/apex-animations">Skill and source on GitHub</a></footer>
+</main>
+<script>
+  const picker = document.querySelector('#film');
+  const player = document.querySelector('#player');
+  function selectFilm() {
+    player.src = 'media/' + picker.value + '.mp4';
+    player.setAttribute('aria-label', picker.selectedOptions[0].textContent);
+  }
+  picker.addEventListener('change', () => {
+    selectFilm();
+    location.replace('#' + picker.value);
+    player.play().catch(() => {});
+  });
+  const selected = [...picker.options].find(option => '#' + option.value === location.hash);
+  if (selected) {
+    picker.value = selected.value;
+    selectFilm();
+  }
+</script>
+</html>
