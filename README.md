@@ -21,3 +21,11 @@ node runtime/render.cjs examples/dusk-bell.cjs bell.mp4
 ```
 
 Use a fresh output filename for each render. See the [renderer guide](references/runtime.md) for FFmpeg setup, still frames, and short previews.
+
+## The Long Way Home
+
+A 30-second example follows a boy and a lamb through a meadow and into a village. The scene draws the cast and scenery in code and synthesizes music and footsteps on the same timeline. [Browse the example source](examples/the-long-way-home.cjs)
+
+```sh
+node runtime/render.cjs examples/the-long-way-home.cjs long-way-home.mp4
+```
