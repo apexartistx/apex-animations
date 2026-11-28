@@ -20,6 +20,10 @@ For shaded 2D anime work, apply the [cel painting and lighting guide](references
 
 For Stickman Director style IDs A1–A8 or B1–B8, read [code art directions](references/stickman-directions.md). Apply the chosen design and motion principles to the original cast.
 
+## Narration
+
+For narrated films, follow the user's voice direction and use local Chatterbox by default when it is available. Chatterbox can synthesize directly from the script with its built-in voice. If the user supplies a reference recording, use it as an audio prompt and keep the same voice across takes. Check an opening passage for pacing and pronunciation, then time the storyboard, cuts, and sound cues against the generated takes. Keep the editable voice takes with the film. If Chatterbox is unavailable, tell the user before substituting a different voice engine.
+
 ## Example routes
 
 - [Dusk Bell](examples/dusk-bell.cjs) demonstrates an illustrated actor, a two-link reach, timed contact and release, layered procedural scenery, camera easing and a synthesized chime.
