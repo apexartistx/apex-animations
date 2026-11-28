@@ -11,10 +11,10 @@ Apex brings those ideas together in an original renderer and editable scenes. In
 
 ## Watch the examples
 
-- [The Long Way Home](https://github.com/apexartistx/apex-animations/releases/download/video-examples/The-Long-Way-Home.mp4) follows a boy and a lamb from a meadow into a village.
-- Dusk Bell shows a fox pulling a bell cord. [Original](https://github.com/apexartistx/apex-animations/releases/download/video-examples/Dusk-Bell.mp4) · [Shaded edition](https://github.com/apexartistx/apex-animations/releases/download/video-examples/Dusk-Bell-Shaded.mp4)
-- The Valley Answers tells one story in six art styles. [Side-by-side comparison](https://github.com/apexartistx/apex-animations/releases/download/video-examples/The-Valley-Answers-Six-styles.mp4) · [All six individual editions](https://github.com/apexartistx/apex-animations/releases/tag/video-examples)
-- Two shorter demonstrations show constrained movement and graphic explanation. [Mechanical press](https://github.com/apexartistx/apex-animations/releases/download/video-examples/press.mp4) · [Queue explainer](https://github.com/apexartistx/apex-animations/releases/download/video-examples/queue.mp4)
+- [The Long Way Home](https://apexartistx.github.io/apex-animations/#The-Long-Way-Home) follows a boy and a lamb from a meadow into a village.
+- Dusk Bell shows a fox pulling a bell cord. [Original](https://apexartistx.github.io/apex-animations/#Dusk-Bell) · [Shaded edition](https://apexartistx.github.io/apex-animations/#Dusk-Bell-Shaded)
+- The Valley Answers tells one story in six art styles. [Side-by-side comparison](https://apexartistx.github.io/apex-animations/#The-Valley-Answers-Six-styles) · [All six individual editions](https://apexartistx.github.io/apex-animations/)
+- Two shorter demonstrations show constrained movement and graphic explanation. [Mechanical press](https://apexartistx.github.io/apex-animations/#press) · [Queue explainer](https://apexartistx.github.io/apex-animations/#queue)
 
 ## Try it locally
 
